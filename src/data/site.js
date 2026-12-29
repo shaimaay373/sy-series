@@ -2,8 +2,8 @@
 export const SITE = {
   name: 'سلسلة SY التعليمية',
   teacher: 'م/ شيماء ياسر',
-  whatsapp: '201009674380', // بكود الدولة ومن غير +
-  phone: '01009674380',
+  whatsapp: '201134056760', // بكود الدولة ومن غير +
+  phone: '01134056760',
   portfolio: 'https://protifilio-eight.vercel.app/',
 }
 
