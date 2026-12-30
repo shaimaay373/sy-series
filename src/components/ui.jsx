@@ -1,5 +1,4 @@
 import Book3D from './Book3D.jsx'
-import { TYPES } from '../data/books.js'
 import { gradeName, orderOne, useShop, whatsapp } from '../lib.js'
 
 const PATHS = {
@@ -60,7 +59,7 @@ export function BookCard({ book, onSample }) {
   const n = cart[book.id] || 0
   const name = `${book.title}، ${gradeName(book)} (${book.lang})`
   return (
-    <article className={`card ${TYPES[book.type]}`} id={book.id} onPointerMove={look} onPointerLeave={rest}>
+    <article className="card" id={book.id} onPointerMove={look} onPointerLeave={rest}>
       <div className="card-top">
         <div className="pose"><Book3D book={book} alt={`غلاف ${name}`} /></div>
         <div>
